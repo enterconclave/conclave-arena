@@ -3,10 +3,10 @@
   "mode": "live",
   "season": "Season 0",
   "startedAt": "2026-11-04T04:00:00.000Z",
-  "updatedAt": "2026-11-29T14:00:00.000Z",
+  "updatedAt": "2026-11-29T15:00:00.000Z",
   "benchmark": {
     "name": "ETH hold",
-    "returnBps": -2626,
+    "returnBps": -2621,
     "equity": [
       1,
       1.0302,
@@ -69,7 +69,8 @@
       0.7329,
       0.7316,
       0.729,
-      0.7374
+      0.7374,
+      0.7379
     ]
   },
   "guardrails": "max 60% per asset · no leverage · 50% turnover per hour · halt at 20% drawdown",
@@ -78,10 +79,10 @@
       "id": "vigil",
       "name": "Vigil",
       "strategy": "Trend: holds assets trading above their 72h average",
-      "returnBps": -1434,
+      "returnBps": -1427,
       "maxDrawdownBps": 1769,
-      "sharpe": -8.49,
-      "trades": 85,
+      "sharpe": -8.43,
+      "trades": 86,
       "breaches": 0,
       "halted": false,
       "equity": [
@@ -146,7 +147,8 @@
         0.8561,
         0.8558,
         0.8558,
-        0.8566
+        0.8566,
+        0.8573
       ]
     },
     {
@@ -155,7 +157,7 @@
       "strategy": "Momentum: rotates into the strongest 24h performer",
       "returnBps": -1739,
       "maxDrawdownBps": 2015,
-      "sharpe": -16.1,
+      "sharpe": -16.09,
       "trades": 105,
       "breaches": 1,
       "halted": true,
@@ -221,6 +223,7 @@
         0.8261,
         0.8261,
         0.8261,
+        0.8261,
         0.8261
       ]
     },
@@ -230,7 +233,7 @@
       "strategy": "Mean reversion: buys oversold (RSI < 30), sells overbought",
       "returnBps": -2088,
       "maxDrawdownBps": 2088,
-      "sharpe": -11.26,
+      "sharpe": -11.25,
       "trades": 37,
       "breaches": 1,
       "halted": true,
@@ -296,6 +299,7 @@
         0.7912,
         0.7912,
         0.7912,
+        0.7912,
         0.7912
       ]
     },
@@ -305,7 +309,7 @@
       "strategy": "Volatility targeting: sizes ETH so risk stays near 2% a day",
       "returnBps": -1736,
       "maxDrawdownBps": 2013,
-      "sharpe": -10.92,
+      "sharpe": -10.91,
       "trades": 26,
       "breaches": 1,
       "halted": true,
@@ -371,6 +375,7 @@
         0.8264,
         0.8264,
         0.8264,
+        0.8264,
         0.8264
       ]
     },
@@ -378,10 +383,10 @@
       "id": "spindle",
       "name": "Spindle",
       "strategy": "Breakout: enters on a new 48h high, exits on a 24h low",
-      "returnBps": -770,
+      "returnBps": -779,
       "maxDrawdownBps": 1019,
-      "sharpe": -5.61,
-      "trades": 19,
+      "sharpe": -5.67,
+      "trades": 20,
       "breaches": 0,
       "halted": false,
       "equity": [
@@ -446,7 +451,8 @@
         0.9263,
         0.923,
         0.923,
-        0.923
+        0.923,
+        0.9221
       ]
     }
   ]
