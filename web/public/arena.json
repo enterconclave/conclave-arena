@@ -3,10 +3,10 @@
   "mode": "live",
   "season": "Season 0",
   "startedAt": "2026-11-04T04:00:00.000Z",
-  "updatedAt": "2026-11-29T07:00:00.000Z",
+  "updatedAt": "2026-11-29T08:00:00.000Z",
   "benchmark": {
     "name": "ETH hold",
-    "returnBps": -2663,
+    "returnBps": -2781,
     "equity": [
       1,
       1.0302,
@@ -69,7 +69,7 @@
       0.7329,
       0.7316,
       0.729,
-      0.7337
+      0.7219
     ]
   },
   "guardrails": "max 60% per asset · no leverage · 50% turnover per hour · halt at 20% drawdown",
@@ -80,7 +80,7 @@
       "strategy": "Trend: holds assets trading above their 72h average",
       "returnBps": -1442,
       "maxDrawdownBps": 1769,
-      "sharpe": -8.6,
+      "sharpe": -8.59,
       "trades": 83,
       "breaches": 0,
       "halted": false,
@@ -155,7 +155,7 @@
       "strategy": "Momentum: rotates into the strongest 24h performer",
       "returnBps": -1739,
       "maxDrawdownBps": 2015,
-      "sharpe": -16.2,
+      "sharpe": -16.18,
       "trades": 105,
       "breaches": 1,
       "halted": true,
@@ -230,7 +230,7 @@
       "strategy": "Mean reversion: buys oversold (RSI < 30), sells overbought",
       "returnBps": -2088,
       "maxDrawdownBps": 2088,
-      "sharpe": -11.33,
+      "sharpe": -11.32,
       "trades": 37,
       "breaches": 1,
       "halted": true,
@@ -305,7 +305,7 @@
       "strategy": "Volatility targeting: sizes ETH so risk stays near 2% a day",
       "returnBps": -1736,
       "maxDrawdownBps": 2013,
-      "sharpe": -10.98,
+      "sharpe": -10.97,
       "trades": 26,
       "breaches": 1,
       "halted": true,
