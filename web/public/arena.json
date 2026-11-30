@@ -3,10 +3,10 @@
   "mode": "live",
   "season": "Season 0",
   "startedAt": "2026-11-04T04:00:00.000Z",
-  "updatedAt": "2026-11-30T21:00:00.000Z",
+  "updatedAt": "2026-11-30T22:00:00.000Z",
   "benchmark": {
     "name": "ETH hold",
-    "returnBps": -2733,
+    "returnBps": -2671,
     "equity": [
       1,
       1.0302,
@@ -73,7 +73,7 @@
       0.7368,
       0.738,
       0.719,
-      0.7267
+      0.7329
     ]
   },
   "guardrails": "max 60% per asset · no leverage · 50% turnover per hour · halt at 20% drawdown",
@@ -163,7 +163,7 @@
       "strategy": "Momentum: rotates into the strongest 24h performer",
       "returnBps": -1739,
       "maxDrawdownBps": 2015,
-      "sharpe": -15.7,
+      "sharpe": -15.69,
       "trades": 105,
       "breaches": 1,
       "halted": true,
@@ -321,7 +321,7 @@
       "strategy": "Volatility targeting: sizes ETH so risk stays near 2% a day",
       "returnBps": -1736,
       "maxDrawdownBps": 2013,
-      "sharpe": -10.65,
+      "sharpe": -10.64,
       "trades": 26,
       "breaches": 1,
       "halted": true,
@@ -398,9 +398,9 @@
       "id": "spindle",
       "name": "Spindle",
       "strategy": "Breakout: enters on a new 48h high, exits on a 24h low",
-      "returnBps": -885,
+      "returnBps": -874,
       "maxDrawdownBps": 1212,
-      "sharpe": -6.12,
+      "sharpe": -6.03,
       "trades": 25,
       "breaches": 0,
       "halted": false,
@@ -470,7 +470,7 @@
         0.9083,
         0.909,
         0.9099,
-        0.9115
+        0.9126
       ]
     }
   ]
