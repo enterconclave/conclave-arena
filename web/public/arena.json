@@ -3,10 +3,10 @@
   "mode": "live",
   "season": "Season 0",
   "startedAt": "2026-11-04T04:00:00.000Z",
-  "updatedAt": "2026-11-30T10:00:00.000Z",
+  "updatedAt": "2026-11-30T11:00:00.000Z",
   "benchmark": {
     "name": "ETH hold",
-    "returnBps": -2620,
+    "returnBps": -2624,
     "equity": [
       1,
       1.0302,
@@ -71,7 +71,8 @@
       0.729,
       0.7374,
       0.7368,
-      0.738
+      0.738,
+      0.7376
     ]
   },
   "guardrails": "max 60% per asset · no leverage · 50% turnover per hour · halt at 20% drawdown",
@@ -82,7 +83,7 @@
       "strategy": "Trend: holds assets trading above their 72h average",
       "returnBps": -1739,
       "maxDrawdownBps": 2040,
-      "sharpe": -10.11,
+      "sharpe": -10.1,
       "trades": 96,
       "breaches": 1,
       "halted": true,
@@ -150,6 +151,7 @@
         0.8558,
         0.8566,
         0.8364,
+        0.8261,
         0.8261
       ]
     },
@@ -159,7 +161,7 @@
       "strategy": "Momentum: rotates into the strongest 24h performer",
       "returnBps": -1739,
       "maxDrawdownBps": 2015,
-      "sharpe": -15.84,
+      "sharpe": -15.82,
       "trades": 105,
       "breaches": 1,
       "halted": true,
@@ -227,6 +229,7 @@
         0.8261,
         0.8261,
         0.8261,
+        0.8261,
         0.8261
       ]
     },
@@ -236,7 +239,7 @@
       "strategy": "Mean reversion: buys oversold (RSI < 30), sells overbought",
       "returnBps": -2088,
       "maxDrawdownBps": 2088,
-      "sharpe": -11.08,
+      "sharpe": -11.07,
       "trades": 37,
       "breaches": 1,
       "halted": true,
@@ -304,6 +307,7 @@
         0.7912,
         0.7912,
         0.7912,
+        0.7912,
         0.7912
       ]
     },
@@ -313,7 +317,7 @@
       "strategy": "Volatility targeting: sizes ETH so risk stays near 2% a day",
       "returnBps": -1736,
       "maxDrawdownBps": 2013,
-      "sharpe": -10.74,
+      "sharpe": -10.73,
       "trades": 26,
       "breaches": 1,
       "halted": true,
@@ -381,6 +385,7 @@
         0.8264,
         0.8264,
         0.8264,
+        0.8264,
         0.8264
       ]
     },
@@ -388,9 +393,9 @@
       "id": "spindle",
       "name": "Spindle",
       "strategy": "Breakout: enters on a new 48h high, exits on a 24h low",
-      "returnBps": -910,
+      "returnBps": -930,
       "maxDrawdownBps": 1212,
-      "sharpe": -6.42,
+      "sharpe": -6.56,
       "trades": 22,
       "breaches": 0,
       "halted": false,
@@ -458,7 +463,8 @@
         0.923,
         0.923,
         0.9083,
-        0.909
+        0.909,
+        0.907
       ]
     }
   ]
