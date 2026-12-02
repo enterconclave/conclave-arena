@@ -3,10 +3,10 @@
   "mode": "live",
   "season": "Season 0",
   "startedAt": "2026-11-04T04:00:00.000Z",
-  "updatedAt": "2026-12-02T15:00:00.000Z",
+  "updatedAt": "2026-12-02T17:00:00.000Z",
   "benchmark": {
     "name": "ETH hold",
-    "returnBps": -2608,
+    "returnBps": -2623,
     "equity": [
       1,
       1.0825,
@@ -71,7 +71,7 @@
       0.7483,
       0.7393,
       0.7408,
-      0.7392
+      0.7377
     ]
   },
   "guardrails": "max 60% per asset · no leverage · 50% turnover per hour · halt at 20% drawdown",
@@ -82,7 +82,7 @@
       "strategy": "Trend: holds assets trading above their 72h average",
       "returnBps": -1739,
       "maxDrawdownBps": 2040,
-      "sharpe": -9.71,
+      "sharpe": -9.69,
       "trades": 96,
       "breaches": 1,
       "halted": true,
@@ -159,7 +159,7 @@
       "strategy": "Momentum: rotates into the strongest 24h performer",
       "returnBps": -1739,
       "maxDrawdownBps": 2015,
-      "sharpe": -15.19,
+      "sharpe": -15.17,
       "trades": 105,
       "breaches": 1,
       "halted": true,
@@ -236,7 +236,7 @@
       "strategy": "Mean reversion: buys oversold (RSI < 30), sells overbought",
       "returnBps": -2088,
       "maxDrawdownBps": 2088,
-      "sharpe": -10.64,
+      "sharpe": -10.62,
       "trades": 37,
       "breaches": 1,
       "halted": true,
@@ -313,7 +313,7 @@
       "strategy": "Volatility targeting: sizes ETH so risk stays near 2% a day",
       "returnBps": -1736,
       "maxDrawdownBps": 2013,
-      "sharpe": -10.31,
+      "sharpe": -10.3,
       "trades": 26,
       "breaches": 1,
       "halted": true,
@@ -388,9 +388,9 @@
       "id": "spindle",
       "name": "Spindle",
       "strategy": "Breakout: enters on a new 48h high, exits on a 24h low",
-      "returnBps": -1017,
-      "maxDrawdownBps": 1257,
-      "sharpe": -6.35,
+      "returnBps": -1024,
+      "maxDrawdownBps": 1266,
+      "sharpe": -6.39,
       "trades": 29,
       "breaches": 0,
       "halted": false,
@@ -458,7 +458,7 @@
         0.9094,
         0.9012,
         0.9005,
-        0.8983
+        0.8976
       ]
     }
   ]
