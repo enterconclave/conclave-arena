@@ -3,10 +3,10 @@
   "mode": "live",
   "season": "Season 0",
   "startedAt": "2026-11-04T04:00:00.000Z",
-  "updatedAt": "2026-12-26T19:00:00.000Z",
+  "updatedAt": "2026-12-26T22:00:00.000Z",
   "benchmark": {
     "name": "ETH hold",
-    "returnBps": -2981,
+    "returnBps": -3012,
     "equity": [
       1,
       1.0717,
@@ -69,7 +69,7 @@
       0.691,
       0.6997,
       0.6997,
-      0.7019
+      0.6988
     ]
   },
   "guardrails": "max 60% per asset · no leverage · 50% turnover per hour · halt at 20% drawdown",
@@ -155,7 +155,7 @@
       "strategy": "Momentum: rotates into the strongest 24h performer",
       "returnBps": -1739,
       "maxDrawdownBps": 2015,
-      "sharpe": -11.11,
+      "sharpe": -11.1,
       "trades": 105,
       "breaches": 1,
       "halted": true,
@@ -230,7 +230,7 @@
       "strategy": "Mean reversion: buys oversold (RSI < 30), sells overbought",
       "returnBps": -2088,
       "maxDrawdownBps": 2088,
-      "sharpe": -7.8,
+      "sharpe": -7.79,
       "trades": 37,
       "breaches": 1,
       "halted": true,
@@ -380,7 +380,7 @@
       "strategy": "Breakout: enters on a new 48h high, exits on a 24h low",
       "returnBps": -1940,
       "maxDrawdownBps": 2157,
-      "sharpe": -6.49,
+      "sharpe": -6.48,
       "trades": 52,
       "breaches": 1,
       "halted": true,
